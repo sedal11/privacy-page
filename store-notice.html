@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>개인정보 수집·이용 안내 - 세탁의달인 (매장 게시용)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      background: #fff;
+      color: #111;
+    }
+
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto;
+      padding: 25mm 25mm 20mm 25mm;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .divider-top,
+    .divider-bottom {
+      width: 100%;
+      height: 4px;
+      background: #111;
+      border-radius: 2px;
+    }
+
+    .divider-thin {
+      width: 60%;
+      height: 1px;
+      background: #999;
+      margin: 16px auto;
+    }
+
+    .header {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .header .brand {
+      font-size: 42px;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      color: #111;
+    }
+
+    .header .subtitle {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.4em;
+      color: #666;
+      margin-top: 4px;
+    }
+
+    .header .title {
+      font-size: 28px;
+      font-weight: 700;
+      margin-top: 24px;
+      color: #111;
+      border-bottom: 3px solid #111;
+      display: inline-block;
+      padding-bottom: 6px;
+    }
+
+    .intro {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 18px;
+      line-height: 1.8;
+      color: #333;
+      max-width: 420px;
+    }
+
+    .info-box {
+      margin-top: 36px;
+      width: 100%;
+      max-width: 440px;
+      border: 2px solid #111;
+      border-radius: 12px;
+      padding: 28px 32px;
+    }
+
+    .info-row {
+      display: flex;
+      align-items: baseline;
+      margin-bottom: 18px;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .info-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .info-label {
+      font-weight: 900;
+      color: #111;
+      min-width: 24px;
+      margin-right: 8px;
+    }
+
+    .info-key {
+      font-weight: 700;
+      color: #111;
+      white-space: nowrap;
+      margin-right: 4px;
+    }
+
+    .info-value {
+      color: #333;
+    }
+
+    .qr-section {
+      text-align: center;
+      margin-top: 36px;
+    }
+
+    .qr-section p {
+      font-size: 16px;
+      line-height: 1.7;
+      color: #555;
+      margin-bottom: 16px;
+    }
+
+    .qr-placeholder {
+      width: 160px;
+      height: 160px;
+      border: 3px dashed #999;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto;
+      color: #999;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .qr-hint {
+      font-size: 12px;
+      color: #999;
+      margin-top: 8px;
+    }
+
+    .footer {
+      margin-top: auto;
+      padding-top: 36px;
+      text-align: center;
+    }
+
+    .footer .brand {
+      font-size: 24px;
+      font-weight: 900;
+      color: #111;
+    }
+
+    .footer .address {
+      font-size: 14px;
+      color: #666;
+      margin-top: 8px;
+      line-height: 1.6;
+    }
+
+    .footer .phone {
+      font-size: 18px;
+      font-weight: 700;
+      color: #111;
+      margin-top: 6px;
+    }
+
+    /* Print styles */
+    @media print {
+      body {
+        background: #fff;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .page {
+        padding: 20mm 22mm 15mm 22mm;
+        min-height: auto;
+        height: 297mm;
+      }
+
+      .no-print {
+        display: none !important;
+      }
+    }
+
+    /* Screen preview styles */
+    @media screen {
+      body {
+        background: #f0f0f0;
+        padding: 20px;
+      }
+
+      .page {
+        background: #fff;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+        border-radius: 4px;
+      }
+
+      .print-button {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        background: #111;
+        color: #fff;
+        border: none;
+        padding: 12px 24px;
+        font-size: 16px;
+        font-weight: 700;
+        font-family: 'Noto Sans KR', sans-serif;
+        border-radius: 8px;
+        cursor: pointer;
+        z-index: 100;
+        transition: background 0.2s;
+      }
+
+      .print-button:hover {
+        background: #333;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <button class="print-button no-print" onclick="window.print()">인쇄하기</button>
+
+  <div class="page">
+    <div class="divider-top"></div>
+
+    <div class="header">
+      <p class="brand">세탁의달인</p>
+      <p class="subtitle">PREMIUM LAUNDRY CARE</p>
+      <p class="title">개인정보 수집·이용 안내</p>
+    </div>
+
+    <div class="divider-thin"></div>
+
+    <p class="intro">
+      세탁의달인은 세탁 서비스 제공을 위해<br>
+      고객님의 개인정보를 수집·이용합니다.
+    </p>
+
+    <div class="info-box">
+      <div class="info-row">
+        <span class="info-label">■</span>
+        <span class="info-key">수집 항목:</span>
+        <span class="info-value">성명, 휴대전화번호</span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">■</span>
+        <span class="info-key">수집 목적:</span>
+        <span class="info-value">세탁 서비스 제공, 완료 알림</span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">■</span>
+        <span class="info-key">보유 기간:</span>
+        <span class="info-value">서비스 종료 후 1년</span>
+      </div>
+    </div>
+
+    <div class="qr-section">
+      <p>
+        자세한 개인정보처리방침은<br>
+        아래 QR코드를 스캔해주세요.
+      </p>
+      <div class="qr-placeholder">
+        QR CODE
+      </div>
+      <p class="qr-hint">개인정보처리방침 전문 링크</p>
+    </div>
+
+    <div class="footer">
+      <div class="divider-thin" style="width: 100%; margin-bottom: 20px;"></div>
+      <p class="brand">세탁의달인</p>
+      <p class="address">
+        대구시 수성구 수성로 185<br>
+        골드클래스아파트상가 202동 108호
+      </p>
+      <p class="phone">&#9742; 010-7280-3245</p>
+    </div>
+
+    <div class="divider-bottom" style="margin-top: 24px;"></div>
+  </div>
+
+</body>
+</html>
